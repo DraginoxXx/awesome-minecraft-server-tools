@@ -28,6 +28,7 @@ Tools for checking server status, monitoring uptime, and tracking player activit
 - [MCStatus.io](https://mcstatus.io) - Simple server status checker with API.
 - [mcsrvstat.us](https://mcsrvstat.us) - Lightweight Minecraft server status checker.
 - [Minecraft Server Status](https://mcsrv.us) - Basic server ping tool.
+- [PingGuard](https://t.me/PingGuardAppBot?start=src_github) - Telegram bot that monitors Minecraft Java and Bedrock servers (also Rust, CS2, GMod and FiveM) and sends down/up alerts, with uptime graphs, Pterodactyl auto-restart and a free trial.
 
 ## Developer APIs
 
